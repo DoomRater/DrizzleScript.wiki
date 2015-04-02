@@ -32,15 +32,22 @@ There are three options here...
 This is the most extensive submenu aside from the menus that dynamically show every available skin and notecard print setting.  Here they are.
 
 -Wet/Mess Timer: Adjusts in minutes how long you'll go in between wetting or messing chances.
+
 -Wet/Mess%: Set how likely you are to hold it, for the first time anyway.  This is whittled down each time you manage to hold it internally.
+
 -Tickle/Tummy Rub: Alter the chance you'll let yourself go while someone distracts you with tickles and tummy rubs!  These chances are not dynamically altered and do not get harder and harder to hold over time... but that could be an option in the future!
 
 # Kawaii Appearance Menu
 If you're using the scripts inside the Kawaii diaper, there are a lot more skin options available to you.
 
 -Help: An option that really needs to be made more visible to the Fluffems.  It gives a quick quip about how to add new textures and notecards to the script.  Did you know you could add as many as you like, memory withstanding?
+
 -Diaper Print: Brings up the list of skins for the Kawaii Diaper's main print.
+
 -Tapes: Brings up a list of skins for the tapes.
+
 -Back Face: Offers a list of butt prints available.  Unsure if this'll stick around or become a mess face in the future.
+
 -Panel: Lists a bunch of different textures to use as a panel.
+
 -Cutie Mark: Because Kawaii diapers actually has a face for cutie marks.
